@@ -1,0 +1,1 @@
+i++ is a compiled programming language (converted to C++). Compiler is written in C#. i++ has support for Linux operating system, but it's practically not tested in Linux environment. Feel free to look into spaghetti code of the compiler or report odd behavior. ippCompiler is not meant to be an actual programming language, but only a hobby project. 
